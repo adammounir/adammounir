@@ -1,4 +1,4 @@
-### AI Student
+## Hi, I'm Adam 👋
 
 Opening the black box of LLMs,<br>Growing networks instead of sizing them.
 
@@ -8,7 +8,7 @@ Opening the black box of LLMs,<br>Growing networks instead of sizing them.
 
 ---
 
-Hi, I'm a Research Student at Inria & CentraleSupélec, in Paris. My work focuses on two main fields:
+I'm a Research Student at Inria & CentraleSupélec, in Paris. My work focuses on two main fields:
 
 - **Mechanistic interpretability of multi-agent LLMs**: explaining which agents and statements drive the outcome of an LLM debate, and which attention heads carry that influence.
 - **Deep learning for EEG decoding**: growing neural networks, which add neurons during training instead of using a fixed width.
