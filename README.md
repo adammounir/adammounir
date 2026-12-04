@@ -1,4 +1,4 @@
-### Research Student
+### AI Student
 
 Opening the black box of LLMs,<br>Growing networks instead of sizing them.
 
